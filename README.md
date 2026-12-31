@@ -4,7 +4,7 @@ A small multi-layer Security Operations Center (SOC) lab built on physical and v
 
 Team project for a technology internship course at the Academy of Cryptography Techniques, 2026.
 
-[Full report (Vietnamese)](soc-wazuh-snort-report.pdf). Some personal information is redacted.
+[Full report (Vietnamese)](soc-wazuh-snort-report.pdf).
 
 ## Contents
 - [Architecture](#architecture)
